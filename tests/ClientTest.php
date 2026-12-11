@@ -52,7 +52,7 @@ test('client: needs an API key, and never reads one from the environment', funct
     $api = new FakeApi([[200, ['id' => 'e1']]]);
     (new Lystok('lk_live_given', ['transport' => $api]))->emails->get('e1');
     assertSame('Bearer lk_live_given', $api->calls[0]['headers']['Authorization']);
-    assertSame('https://api.lystok.com/v1/emails/e1', $api->calls[0]['url']);
+    assertSame('https://lystok-api.voloshyn.space/v1/emails/e1', $api->calls[0]['url']);
 });
 
 test('client: send', function () {

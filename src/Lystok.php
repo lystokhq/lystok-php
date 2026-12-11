@@ -22,7 +22,7 @@ namespace Lystok;
 final class Lystok
 {
     public const VERSION = '0.1.0';
-    private const DEFAULT_BASE_URL = 'https://api.lystok.com';
+    private const DEFAULT_BASE_URL = 'https://lystok-api.voloshyn.space';
     private const RETRY_STATUSES = [408, 429, 500, 502, 503, 504];
 
     public readonly Emails $emails;
@@ -39,7 +39,7 @@ final class Lystok
     /**
      * @param string $apiKey An API key from Settings → For developers (`lk_live_…`).
      * @param array{base_url?: string, timeout?: float, max_retries?: int, transport?: callable} $options
-     *     `base_url` (default `https://api.lystok.com`); `timeout`: how long one attempt may wait,
+     *     `base_url` (default `https://lystok-api.voloshyn.space`); `timeout`: how long one attempt may wait,
      *     in seconds (30); `max_retries`: how many times to try again after a network error, a
      *     timeout, 429 or 5xx (2) — safe for emails too, every send carries an `Idempotency-Key`;
      *     `transport`: your own HTTP sender, see {@see Lystok::curl()}.

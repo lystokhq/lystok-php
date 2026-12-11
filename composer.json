@@ -4,7 +4,7 @@
     "type": "library",
     "license": "MIT",
     "keywords": ["lystok", "email", "transactional email", "api", "webhooks"],
-    "homepage": "https://lystok.com",
+    "homepage": "https://lystok.voloshyn.space",
     "require": {
         "php": ">=8.2",
         "ext-curl": "*",
